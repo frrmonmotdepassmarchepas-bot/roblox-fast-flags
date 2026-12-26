@@ -1,2 +1,2 @@
 # roblox-fast-flags
-void trap fast flag
+send this fast flags in void trap for better fps
