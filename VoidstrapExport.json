@@ -228,4 +228,7 @@
 "FLogNetwork": "7",
 "FStringGetPlayerImageDefaultTimeout": "1",
 "FStringTerrainMaterialTablePre2022": ""
+    "FFlagDebugSkyGray": "True",
+    "DFFlagDebugPauseVoxelizer": "True"
 }
+
