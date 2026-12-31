@@ -227,7 +227,7 @@
 "FIntBloomFrmCutoff": "-1",
 "FLogNetwork": "7",
 "FStringGetPlayerImageDefaultTimeout": "1",
-"FStringTerrainMaterialTablePre2022": ""
+    "FStringTerrainMaterialTablePre2022": "",
     "DFFlagDebugPauseVoxelizer": "True"
 }
 
